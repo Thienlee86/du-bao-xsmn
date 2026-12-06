@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:47:00.064Z",
+  "updatedAt": "2026-12-06T19:07:49.729Z",
   "success": 21,
   "failed": 0,
   "total": 21,
@@ -79,15 +79,15 @@
     },
     "kien-giang": {
       "ok": true,
-      "drawDate": "2026-11-29"
+      "drawDate": "2026-12-06"
     },
     "da-lat": {
       "ok": true,
-      "drawDate": "2026-11-29"
+      "drawDate": "2026-12-06"
     },
     "tien-giang": {
       "ok": true,
-      "drawDate": "2026-11-29"
+      "drawDate": "2026-12-06"
     }
   }
 }
