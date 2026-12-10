@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T00:34:41.148Z",
+  "updatedAt": "2026-12-10T01:22:45.563Z",
   "success": 21,
   "failed": 0,
   "total": 21,
@@ -31,15 +31,15 @@
     },
     "dong-nai": {
       "ok": true,
-      "drawDate": "2026-12-02"
+      "drawDate": "2026-12-09"
     },
     "can-tho": {
       "ok": true,
-      "drawDate": "2026-12-02"
+      "drawDate": "2026-12-09"
     },
     "soc-trang": {
       "ok": true,
-      "drawDate": "2026-12-02"
+      "drawDate": "2026-12-09"
     },
     "tay-ninh": {
       "ok": true,
