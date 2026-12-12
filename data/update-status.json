@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:00:38.248Z",
+  "updatedAt": "2026-12-12T04:00:48.869Z",
   "success": 21,
   "failed": 0,
   "total": 21,
@@ -55,15 +55,15 @@
     },
     "vinh-long": {
       "ok": true,
-      "drawDate": "2026-12-04"
+      "drawDate": "2026-12-11"
     },
     "binh-duong": {
       "ok": true,
-      "drawDate": "2026-12-04"
+      "drawDate": "2026-12-11"
     },
     "tra-vinh": {
       "ok": true,
-      "drawDate": "2026-12-04"
+      "drawDate": "2026-12-11"
     },
     "long-an": {
       "ok": true,
