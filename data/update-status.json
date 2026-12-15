@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:25:19.329Z",
+  "updatedAt": "2026-12-15T10:13:24.825Z",
   "success": 21,
   "failed": 0,
   "total": 21,
@@ -19,15 +19,15 @@
     },
     "ben-tre": {
       "ok": true,
-      "drawDate": "2026-12-08"
+      "drawDate": "2026-12-15"
     },
     "vung-tau": {
       "ok": true,
-      "drawDate": "2026-12-08"
+      "drawDate": "2026-12-15"
     },
     "bac-lieu": {
       "ok": true,
-      "drawDate": "2026-12-08"
+      "drawDate": "2026-12-15"
     },
     "dong-nai": {
       "ok": true,
