@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:41:40.770Z",
+  "updatedAt": "2026-12-19T15:44:55.150Z",
   "success": 21,
   "failed": 0,
   "total": 21,
@@ -7,7 +7,7 @@
   "provinces": {
     "tphcm": {
       "ok": true,
-      "drawDate": "2026-12-14"
+      "drawDate": "2026-12-19"
     },
     "dong-thap": {
       "ok": true,
@@ -67,15 +67,15 @@
     },
     "long-an": {
       "ok": true,
-      "drawDate": "2026-12-12"
+      "drawDate": "2026-12-19"
     },
     "binh-phuoc": {
       "ok": true,
-      "drawDate": "2026-12-12"
+      "drawDate": "2026-12-19"
     },
     "hau-giang": {
       "ok": true,
-      "drawDate": "2026-12-12"
+      "drawDate": "2026-12-19"
     },
     "kien-giang": {
       "ok": true,
