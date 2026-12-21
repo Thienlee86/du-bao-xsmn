@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:12:05.698Z",
+  "updatedAt": "2026-12-21T20:08:01.544Z",
   "success": 21,
   "failed": 0,
   "total": 21,
@@ -7,15 +7,15 @@
   "provinces": {
     "tphcm": {
       "ok": true,
-      "drawDate": "2026-12-19"
+      "drawDate": "2026-12-21"
     },
     "dong-thap": {
       "ok": true,
-      "drawDate": "2026-12-14"
+      "drawDate": "2026-12-21"
     },
     "ca-mau": {
       "ok": true,
-      "drawDate": "2026-12-14"
+      "drawDate": "2026-12-21"
     },
     "ben-tre": {
       "ok": true,
