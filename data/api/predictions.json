@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:18:01.101Z",
+  "generatedAt": "2026-12-23T17:49:12.051Z",
   "sourceGeneratedAt": null,
   "provinceCount": 21,
   "ready": true,
@@ -1723,49 +1723,49 @@
       "province": "can-tho",
       "provinceName": "Cần Thơ",
       "basedOnDraws": 100,
-      "latestDrawDate": "2026-12-16",
-      "latestSpecialPrize": "700360",
+      "latestDrawDate": "2026-12-23",
+      "latestSpecialPrize": "249735",
       "prediction": {
         "specialPrize6Digits": [
           {
-            "number": "787961",
-            "score": 81.39
-          },
-          {
-            "number": "783961",
-            "score": 80.4
-          },
-          {
-            "number": "287961",
-            "score": 79.98
-          },
-          {
-            "number": "787461",
-            "score": 79.45
+            "number": "217961",
+            "score": 79.99
           },
           {
             "number": "717961",
-            "score": 79.43
+            "score": 79.49
           },
           {
-            "number": "787901",
-            "score": 79.42
+            "number": "213961",
+            "score": 79.03
           },
           {
-            "number": "787967",
-            "score": 79.42
+            "number": "267961",
+            "score": 78.96
           },
           {
-            "number": "283961",
-            "score": 78.98
+            "number": "217461",
+            "score": 78.53
           },
           {
-            "number": "687961",
-            "score": 78.95
+            "number": "713961",
+            "score": 78.53
           },
           {
-            "number": "783461",
+            "number": "217901",
             "score": 78.5
+          },
+          {
+            "number": "217967",
+            "score": 78.5
+          },
+          {
+            "number": "767961",
+            "score": 78.47
+          },
+          {
+            "number": "617961",
+            "score": 78.07
           }
         ],
         "last2Digits": [
@@ -1782,7 +1782,7 @@
             "score": 73.88
           },
           {
-            "number": "41",
+            "number": "31",
             "score": 72.13
           },
           {
@@ -1790,19 +1790,19 @@
             "score": 70.5
           },
           {
-            "number": "69",
+            "number": "65",
             "score": 70.5
           },
           {
-            "number": "31",
+            "number": "41",
+            "score": 70.38
+          },
+          {
+            "number": "37",
             "score": 68.75
           },
           {
-            "number": "47",
-            "score": 68.75
-          },
-          {
-            "number": "09",
+            "number": "05",
             "score": 67.12
           },
           {
@@ -1815,12 +1815,12 @@
             "position": 1,
             "candidates": [
               {
-                "digit": "7",
-                "score": 93.5
+                "digit": "2",
+                "score": 90.25
               },
               {
-                "digit": "2",
-                "score": 83.5
+                "digit": "7",
+                "score": 86.75
               },
               {
                 "digit": "6",
@@ -1840,15 +1840,15 @@
             "position": 2,
             "candidates": [
               {
-                "digit": "8",
-                "score": 77.25
-              },
-              {
                 "digit": "1",
-                "score": 70.5
+                "score": 74
               },
               {
                 "digit": "6",
+                "score": 70.5
+              },
+              {
+                "digit": "8",
                 "score": 67
               },
               {
@@ -1907,7 +1907,7 @@
               },
               {
                 "digit": "3",
-                "score": 56.75
+                "score": 53.5
               }
             ]
           },
@@ -1923,12 +1923,12 @@
                 "score": 70.5
               },
               {
-                "digit": "4",
+                "digit": "3",
                 "score": 67
               },
               {
-                "digit": "3",
-                "score": 60.25
+                "digit": "4",
+                "score": 63.5
               },
               {
                 "digit": "5",
@@ -1948,7 +1948,7 @@
                 "score": 70.5
               },
               {
-                "digit": "9",
+                "digit": "5",
                 "score": 63.75
               },
               {
@@ -2213,17 +2213,17 @@
       "province": "dong-nai",
       "provinceName": "Đồng Nai",
       "basedOnDraws": 100,
-      "latestDrawDate": "2026-12-16",
-      "latestSpecialPrize": "672130",
+      "latestDrawDate": "2026-12-23",
+      "latestSpecialPrize": "060907",
       "prediction": {
         "specialPrize6Digits": [
           {
             "number": "040881",
-            "score": 84.64
+            "score": 84.18
           },
           {
             "number": "040887",
-            "score": 84.11
+            "score": 83.65
           },
           {
             "number": "070881",
@@ -2235,27 +2235,27 @@
           },
           {
             "number": "041881",
-            "score": 82.7
+            "score": 81.78
           },
           {
             "number": "640881",
-            "score": 82.24
+            "score": 81.78
           },
           {
             "number": "041887",
-            "score": 82.21
+            "score": 81.29
           },
           {
             "number": "071881",
-            "score": 81.75
+            "score": 81.29
           },
           {
             "number": "640887",
-            "score": 81.75
+            "score": 81.29
           },
           {
-            "number": "049881",
-            "score": 81.68
+            "number": "670881",
+            "score": 81.29
           }
         ],
         "last2Digits": [
@@ -2268,11 +2268,11 @@
             "score": 80.38
           },
           {
-            "number": "11",
+            "number": "01",
             "score": 75.5
           },
           {
-            "number": "17",
+            "number": "07",
             "score": 73.75
           },
           {
@@ -2280,11 +2280,11 @@
             "score": 73.75
           },
           {
-            "number": "01",
+            "number": "11",
             "score": 72.13
           },
           {
-            "number": "07",
+            "number": "17",
             "score": 70.38
           },
           {
@@ -2331,7 +2331,7 @@
             "candidates": [
               {
                 "digit": "4",
-                "score": 87
+                "score": 83.75
               },
               {
                 "digit": "7",
@@ -2356,7 +2356,7 @@
             "candidates": [
               {
                 "digit": "0",
-                "score": 87
+                "score": 90.25
               },
               {
                 "digit": "1",
@@ -2381,7 +2381,7 @@
             "candidates": [
               {
                 "digit": "8",
-                "score": 83.75
+                "score": 80.5
               },
               {
                 "digit": "3",
@@ -2392,11 +2392,11 @@
                 "score": 63.75
               },
               {
-                "digit": "0",
-                "score": 57
+                "digit": "9",
+                "score": 60.25
               },
               {
-                "digit": "9",
+                "digit": "0",
                 "score": 53.5
               }
             ]
@@ -2409,11 +2409,11 @@
                 "score": 80.5
               },
               {
-                "digit": "1",
+                "digit": "0",
                 "score": 67.25
               },
               {
-                "digit": "0",
+                "digit": "1",
                 "score": 60.5
               },
               {
@@ -3438,8 +3438,8 @@
       "province": "soc-trang",
       "provinceName": "Sóc Trăng",
       "basedOnDraws": 100,
-      "latestDrawDate": "2026-12-16",
-      "latestSpecialPrize": "585615",
+      "latestDrawDate": "2026-12-23",
+      "latestSpecialPrize": "588589",
       "prediction": {
         "specialPrize6Digits": [
           {
@@ -3448,49 +3448,49 @@
           },
           {
             "number": "377299",
-            "score": 85.99
-          },
-          {
-            "number": "277295",
-            "score": 85.49
+            "score": 86.45
           },
           {
             "number": "273299",
             "score": 85.46
           },
           {
+            "number": "277295",
+            "score": 85.03
+          },
+          {
+            "number": "287299",
+            "score": 85
+          },
+          {
+            "number": "277599",
+            "score": 84.52
+          },
+          {
+            "number": "373299",
+            "score": 84.51
+          },
+          {
+            "number": "277289",
+            "score": 84.49
+          },
+          {
             "number": "377295",
             "score": 84.08
           },
           {
-            "number": "287299",
-            "score": 84.06
-          },
-          {
-            "number": "373299",
+            "number": "387299",
             "score": 84.05
-          },
-          {
-            "number": "273295",
-            "score": 83.59
-          },
-          {
-            "number": "277599",
-            "score": 83.57
-          },
-          {
-            "number": "277239",
-            "score": 83.54
           }
         ],
         "last2Digits": [
           {
             "number": "99",
-            "score": 87
+            "score": 88.63
           },
           {
-            "number": "39",
-            "score": 80.38
+            "number": "89",
+            "score": 83.63
           },
           {
             "number": "95",
@@ -3498,10 +3498,10 @@
           },
           {
             "number": "59",
-            "score": 78.63
+            "score": 80.25
           },
           {
-            "number": "89",
+            "number": "09",
             "score": 76.88
           },
           {
@@ -3509,19 +3509,19 @@
             "score": 75.38
           },
           {
-            "number": "35",
-            "score": 73.75
+            "number": "85",
+            "score": 75.37
           },
           {
-            "number": "09",
-            "score": 73.5
+            "number": "39",
+            "score": 75.13
+          },
+          {
+            "number": "49",
+            "score": 73.38
           },
           {
             "number": "55",
-            "score": 72
-          },
-          {
-            "number": "91",
             "score": 72
           }
         ],
@@ -3531,7 +3531,7 @@
             "candidates": [
               {
                 "digit": "2",
-                "score": 93.5
+                "score": 90.25
               },
               {
                 "digit": "3",
@@ -3543,7 +3543,7 @@
               },
               {
                 "digit": "5",
-                "score": 63.5
+                "score": 66.75
               },
               {
                 "digit": "7",
@@ -3560,7 +3560,7 @@
               },
               {
                 "digit": "8",
-                "score": 73.75
+                "score": 77
               },
               {
                 "digit": "0",
@@ -3589,7 +3589,7 @@
               },
               {
                 "digit": "8",
-                "score": 63.75
+                "score": 67
               },
               {
                 "digit": "1",
@@ -3610,7 +3610,7 @@
               },
               {
                 "digit": "5",
-                "score": 70.5
+                "score": 73.75
               },
               {
                 "digit": "0",
@@ -3634,19 +3634,19 @@
                 "score": 80.5
               },
               {
-                "digit": "3",
-                "score": 67.25
+                "digit": "8",
+                "score": 70.5
               },
               {
                 "digit": "5",
                 "score": 63.75
               },
               {
-                "digit": "8",
-                "score": 60.25
+                "digit": "0",
+                "score": 57
               },
               {
-                "digit": "0",
+                "digit": "3",
                 "score": 53.5
               }
             ]
@@ -3656,7 +3656,7 @@
             "candidates": [
               {
                 "digit": "9",
-                "score": 93.5
+                "score": 96.75
               },
               {
                 "digit": "5",
@@ -3668,7 +3668,7 @@
               },
               {
                 "digit": "1",
-                "score": 63.5
+                "score": 60.25
               },
               {
                 "digit": "0",
