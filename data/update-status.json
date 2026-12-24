@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:49:57.556Z",
+  "updatedAt": "2026-12-24T17:36:39.172Z",
   "success": 21,
   "failed": 0,
   "total": 21,
@@ -43,15 +43,15 @@
     },
     "tay-ninh": {
       "ok": true,
-      "drawDate": "2026-12-17"
+      "drawDate": "2026-12-24"
     },
     "an-giang": {
       "ok": true,
-      "drawDate": "2026-12-17"
+      "drawDate": "2026-12-24"
     },
     "binh-thuan": {
       "ok": true,
-      "drawDate": "2026-12-17"
+      "drawDate": "2026-12-24"
     },
     "vinh-long": {
       "ok": true,
